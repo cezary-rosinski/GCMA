@@ -1,0 +1,195 @@
+{
+  "text_source": "Florence, May 29, 1592\nMost Honoured Lord,\nSince my last, written unto your Honour from Florence, till this present, I have had a very unquiet time; \n\nI was with my last journey much distempered, which could not cause less than an ague. In sickness we have care of our life and forget our duties: so that I have rested your Honour’s debtor for the peregrination of the Archduke Maximilian to Rome three posts, which I will now pay. \n\nHis Highness arrived in the city on Tuesday in the Settimana Santa, as they term it, accompanied with three others, of which one went for the master of all. The Archduke was attired in slight leather, without any manner of trimming, his hat buttoned up on the one side, his cloak clasped together in the neck, and turned over upon his shoulder, the one side of his face, and a good part of his forehead, handled like a servant newly come from blacking his master’s saddle. The first, second, and better part of the third day, he spent in religious services, as beholding the relics, visitation of the seven churches, etc.\nOn Thursday toward evening, he discovered himself to two Jesuits, that were lately come from Vienna, meaning to be brought by them unto the Cardinal Madrutz. \nThe Cardinal used practick to bring him to the Pope, which then was not easy, for an accident had fallen out in Rome, that occasioned the Pope to feign himself sick from Thursday before Easter to the Saturday after Easter, as I signified unto your Honour. \nNotwithstanding, Madrutz dealt in it with exceeding diligence, and the Archduke came to conference with the Pope in the Vatican on Friday at night before Easter. \n\nThe cause of his coming was more conjecturable than certain; for though men of great judgment held that it was only to withstand the marriage between the King of Poland and the daughter of Austria, yet wanted not some that said the Archduke had given over those desires. The time was too scant for such an effect, the match crossed not his proceedings; and further, the Pope was not to be dealt with that way, who had delegated some thirty days before the Cardinal Razevil into those parts to no other effect than to consummate the marriage. So that it was rather to be thought he came to have the Emperor solicited by Papal letters to surrender unto him the Roman crown, or that of Hungary: this was the second opinion.\nSince his departure (which was presently after the Holy Days), we hear the marriage day (appointed as on the 26th of April past), to have been rejourned till that day three weeks following. Some stirs are expected. The Pope’s present unto him at his leave-taking was a medaglia in gold, of his own person, and a hollow jewel, having in it a piece of the cross on which Christ was crucified (as he made him believe) and annexed unto it an indulgence of 8,000 years (notable religion!).\nTouching my private self, I continue in the house of Signor Bacchio Boni, in Via Larga, where I am reasonably well accommodated, but for my ten crowns a month. The times are dear in extremity.\nI think to remain in these parts this summer; and, as I imagine, between your Honour’s departure out of Italy and mine, there will be no great difference. If anything occur wherein I may serve your Honour, I beseech it will please you not to let me be ignorant of it. And so (my good Lord), recommending myself unto your most honourable favour and love, I humbly take my leave for this present 29th of May, 1592.\nYour Honour’s servant,\nHenry Wotton\n",
+  "metadata": {
+    "document_type": "letter",
+    "author": "Wotton, Henry",
+    "recipient": "Zouche of Harringworth, Edward La Zouche, Baron, 1556?-1625",
+    "date_place": "29-May-1592, Florence",
+    "keywords": "Jesuits@https://www.wikidata.org/wiki/Q36380$Jesuits| Archduke Maximilian III of Austria@https://www.wikidata.org/wiki/Q283909$the Archduke Maximilian| Pope Clement VIII@https://www.wikidata.org/wiki/Q170395$the Pope| Cardinal Ludovico Madruzzo@https://www.wikidata.org/wiki/Q1233211$the Cardinal Madrutz| Sigismund III Vasa@https://www.wikidata.org/wiki/Q52940$the King of Poland| Cardinal Jerzy Radziwiłł@https://www.wikidata.org/wiki/Q941634$the Cardinal Razevil| Baccio Boni$Signor Bacchio Boni|",
+    "abstract": "This letter from Wotton to Lord Zouche reports on Wotton’s personal illness, the visit of Archduke Maximilian to Rome, and the broader political maneuvering surrounding his visit. Wotton describes Maximilian’s humble attire upon his arrival in Rome, emphasizing his religious piety and the clandestine nature of his interactions with Jesuits and Cardinal Madrutz. The Pope, having recently staged an illness due to a prior political incident, was hesitant to meet the Archduke but eventually did so. There is speculation about the purpose of Maximilian’s visit. Some believed it was to prevent the marriage between the King of Poland (Sigismund III) and a daughter of Austria, but others dismissed this theory in favor of the idea that Maximilian sought Papal intervention to pressure the Emperor into abdicating either the Roman or Hungarian crown in his favor. The letter also notes that the Pope presented Maximilian with a religious relic and a gold medaglia, laden with indulgences—a gesture Wotton dismisses with sarcasm. On a personal note, Wotton discusses his continued residence in Florence at the house of Bacchio Boni, his financial concerns, and his likely stay in Italy over the summer. The letter closes with a request to remain informed of any relevant political affairs."
+  },
+  "markers_of_conspiratorial_language": {
+    "modal_verbs": [
+      "could not",
+      "will",
+      "was not to be",
+      "might (implicit via conjecture)",
+      "would (counterfactual/conditional force)"
+    ],
+    "evaluative_language": [
+      "unquiet",
+      "slight leather",
+      "handled like a servant",
+      "used practick",
+      "not easy",
+      "exceeding diligence",
+      "more conjecturable than certain",
+      "men of great judgment",
+      "too scant",
+      "crossed not",
+      "notable religion!",
+      "dear in extremity"
+    ],
+    "syntax_and_conditional_constructions": [
+      "for though ... yet ...",
+      "So that it was rather to be thought ...",
+      "which then was not easy, for ...",
+      "as I imagine ... there will be no great difference",
+      "If anything occur ... I beseech ... not to let me be ignorant"
+    ],
+    "discourse_markers": [
+      "as they term it",
+      "meaning to be brought",
+      "as I signified unto your Honour",
+      "more conjecturable than certain",
+      "though ... held that",
+      "wanted not some that said",
+      "So that it was rather to be thought",
+      "this was the second opinion",
+      "we hear",
+      "Some stirs are expected"
+    ],
+    "punctuation": [
+      "etc.",
+      "semicolon (;) used for qualification and diplomatic aside",
+      "parentheses for asides",
+      "exclamation point in “(notable religion!)”"
+    ]
+  },
+  "analysis_overview": {
+    "segments": [
+      "Segment 1: Concealment and clerical brokerage — Maximilian reveals himself to Jesuits to be conveyed to Cardinal Madruzzo",
+      "Segment 2: Managed access to the Pope — papal feigned illness, Madruzzo’s ‘practick’, and the Vatican conference",
+      "Segment 3: Competing explanations of Maximilian’s design — marriage politics vs. papal pressure on the Emperor",
+      "Segment 4: Post-visit signals and expectation of ‘stirs’ — rescheduled marriage and anticipated unrest",
+      "Segment 5: Papal gift, relic-claim, indulgences, and Wotton’s sarcasm as evaluative framing"
+    ],
+    "no_of_excerpts": {
+      "observed": 5,
+      "rumored": 2,
+      "inferred": 3
+    }
+  },
+  "excerpts": [
+    {
+      "excerpt": "On Thursday toward evening, he discovered himself to two Jesuits, that were lately come from Vienna, meaning to be brought by them unto the Cardinal Madrutz.",
+      "gcma_classification": "observed",
+      "explanation_of_chosen_gcma_type": "Reports a concrete covert-seeming move (self-disclosure to Jesuits for controlled conveyance) with specific timing (‘Thursday toward evening’) and named intermediaries. It describes an operational step in ecclesiastical brokerage rather than mere rumor.",
+      "paranoia_detected": false,
+      "explanation_of_paranoia_detection": "No hyperbolic fear or obsessive framing; the line is descriptive and procedural.",
+      "people_mentioned_in_excerpt": [
+        "Archduke Maximilian III of Austria",
+        "Cardinal Ludovico Madruzzo"
+      ],
+      "segment": "Segment 1: Concealment and clerical brokerage — Maximilian reveals himself to Jesuits to be conveyed to Cardinal Madruzzo"
+    },
+    {
+      "excerpt": "The Cardinal used practick to bring him to the Pope, which then was not easy, for an accident had fallen out in Rome, that occasioned the Pope to feign himself sick from Thursday before Easter to the Saturday after Easter, as I signified unto your Honour.",
+      "gcma_classification": "observed",
+      "explanation_of_chosen_gcma_type": "Describes a documented-like sequence of managed access: a cardinal’s ‘practick’ (political practice/management) and the Pope’s staged illness with a bounded timeframe. This reads as insider reporting on court choreography rather than speculation about unknown actors.",
+      "paranoia_detected": false,
+      "explanation_of_paranoia_detection": "The tone is controlled; ‘feign himself sick’ is an accusation of tactical dissimulation, not a sweeping paranoid worldview.",
+      "people_mentioned_in_excerpt": [
+        "Cardinal Ludovico Madruzzo",
+        "Pope Clement VIII",
+        "Archduke Maximilian III of Austria"
+      ],
+      "segment": "Segment 2: Managed access to the Pope — papal feigned illness, Madruzzo’s ‘practick’, and the Vatican conference"
+    },
+    {
+      "excerpt": "Notwithstanding, Madrutz dealt in it with exceeding diligence, and the Archduke came to conference with the Pope in the Vatican on Friday at night before Easter.",
+      "gcma_classification": "observed",
+      "explanation_of_chosen_gcma_type": "Gives a specific diplomatic outcome (a Vatican conference) with precise temporal placement (‘Friday at night before Easter’) and named participants, consistent with observed high-level negotiation under constrained access.",
+      "paranoia_detected": false,
+      "explanation_of_paranoia_detection": "No emotional intensifiers beyond ‘exceeding diligence’; it functions as appraisal of effort, not paranoia.",
+      "people_mentioned_in_excerpt": [
+        "Cardinal Ludovico Madruzzo",
+        "Archduke Maximilian III of Austria",
+        "Pope Clement VIII"
+      ],
+      "segment": "Segment 2: Managed access to the Pope — papal feigned illness, Madruzzo’s ‘practick’, and the Vatican conference"
+    },
+    {
+      "excerpt": "The cause of his coming was more conjecturable than certain;",
+      "gcma_classification": "inferred",
+      "explanation_of_chosen_gcma_type": "An explicit metadiscursive signal that what follows is deduction rather than verified intelligence; it opens the space for attributing hidden design.",
+      "paranoia_detected": false,
+      "explanation_of_paranoia_detection": "The author flags uncertainty rather than escalating fear; this is cautious diplomatic epistemology.",
+      "people_mentioned_in_excerpt": [
+        "Archduke Maximilian III of Austria"
+      ],
+      "segment": "Segment 3: Competing explanations of Maximilian’s design — marriage politics vs. papal pressure on the Emperor"
+    },
+    {
+      "excerpt": "for though men of great judgment held that it was only to withstand the marriage between the King of Poland and the daughter of Austria, yet wanted not some that said the Archduke had given over those desires.",
+      "gcma_classification": "rumored",
+      "explanation_of_chosen_gcma_type": "Competing secondhand assessments (‘men ... held’, ‘some ... said’) about Maximilian’s intent. The phrasing indicates a court-information ecology rather than corroborated policy documentation.",
+      "paranoia_detected": false,
+      "explanation_of_paranoia_detection": "Plural viewpoints are reported without alarmist escalation; no ‘eyes everywhere’ style claims.",
+      "people_mentioned_in_excerpt": [
+        "Archduke Maximilian III of Austria",
+        "Sigismund III Vasa"
+      ],
+      "segment": "Segment 3: Competing explanations of Maximilian’s design — marriage politics vs. papal pressure on the Emperor"
+    },
+    {
+      "excerpt": "and further, the Pope was not to be dealt with that way, who had delegated some thirty days before the Cardinal Razevil into those parts to no other effect than to consummate the marriage.",
+      "gcma_classification": "observed",
+      "explanation_of_chosen_gcma_type": "Cites a concrete institutional action (papal delegation of Cardinal Radziwiłł ‘some thirty days before’) with a stated diplomatic aim, used as evidence within the argument. The specificity supports an ‘observed’ classification even if deployed rhetorically.",
+      "paranoia_detected": false,
+      "explanation_of_paranoia_detection": "Argumentative but not irrational; it leverages policy timing, not emotional dread.",
+      "people_mentioned_in_excerpt": [
+        "Pope Clement VIII",
+        "Cardinal Jerzy Radziwiłł",
+        "Sigismund III Vasa"
+      ],
+      "segment": "Segment 3: Competing explanations of Maximilian’s design — marriage politics vs. papal pressure on the Emperor"
+    },
+    {
+      "excerpt": "So that it was rather to be thought he came to have the Emperor solicited by Papal letters to surrender unto him the Roman crown, or that of Hungary: this was the second opinion.",
+      "gcma_classification": "inferred",
+      "explanation_of_chosen_gcma_type": "Classic inferred-conspiracy construction (‘rather to be thought’) assigning a hidden strategic objective (papal pressure on the Emperor to cede crowns). It is an interpretive leap from circumstantial timing to motive.",
+      "paranoia_detected": false,
+      "explanation_of_paranoia_detection": "Speculation is restrained and framed as one ‘opinion’; no hyperbolic certainty or obsession.",
+      "people_mentioned_in_excerpt": [
+        "Archduke Maximilian III of Austria",
+        "Pope Clement VIII",
+        "The Emperor"
+      ],
+      "segment": "Segment 3: Competing explanations of Maximilian’s design — marriage politics vs. papal pressure on the Emperor"
+    },
+    {
+      "excerpt": "Since his departure (which was presently after the Holy Days), we hear the marriage day (appointed as on the 26th of April past), to have been rejourned till that day three weeks following.",
+      "gcma_classification": "rumored",
+      "explanation_of_chosen_gcma_type": "Explicit hearsay marker (‘we hear’) about schedule alteration. The detail of dates exists, but the channel is secondhand and presented as information requiring confirmation.",
+      "paranoia_detected": false,
+      "explanation_of_paranoia_detection": "No anxious or catastrophic rhetoric; it is routine diplomatic reporting of an unverified update.",
+      "people_mentioned_in_excerpt": [
+        "Archduke Maximilian III of Austria",
+        "Sigismund III Vasa"
+      ],
+      "segment": "Segment 4: Post-visit signals and expectation of ‘stirs’ — rescheduled marriage and anticipated unrest"
+    },
+    {
+      "excerpt": "Some stirs are expected.",
+      "gcma_classification": "inferred",
+      "explanation_of_chosen_gcma_type": "A predictive, non-specific forecast of disturbance built on context rather than evidence, typical of dispatch-style anticipation of factional reaction.",
+      "paranoia_detected": false,
+      "explanation_of_paranoia_detection": "It is vague and cautious, without doomsday imagery or totalizing distrust.",
+      "people_mentioned_in_excerpt": [],
+      "segment": "Segment 4: Post-visit signals and expectation of ‘stirs’ — rescheduled marriage and anticipated unrest"
+    },
+    {
+      "excerpt": "The Pope’s present unto him at his leave-taking was a medaglia in gold, of his own person, and a hollow jewel, having in it a piece of the cross on which Christ was crucified (as he made him believe) and annexed unto it an indulgence of 8,000 years (notable religion!).",
+      "gcma_classification": "observed",
+      "explanation_of_chosen_gcma_type": "Reports a concrete ceremonial exchange (gift + claimed relic + quantified indulgence). The parenthetical ‘as he made him believe’ introduces a deception claim, while the numbered indulgence and gift description provide specificity consistent with observed court practice.",
+      "paranoia_detected": false,
+      "explanation_of_paranoia_detection": "Contains sarcasm (‘notable religion!’) and skepticism, but not the exaggerated, obsessive tone typical of paranoia.",
+      "people_mentioned_in_excerpt": [
+        "Pope Clement VIII",
+        "Archduke Maximilian III of Austria"
+      ],
+      "segment": "Segment 5: Papal gift, relic-claim, indulgences, and Wotton’s sarcasm as evaluative framing"
+    }
+  ]
+}

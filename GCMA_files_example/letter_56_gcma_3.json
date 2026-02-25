@@ -1,0 +1,138 @@
+{
+  "text_source": "7. To LORD ZOUCHE\nReliq., 4th ed., p. 585\nWotton writes to Lord Zouche at Altdorf of his arrival at Ingolstadt, of a disgraced Englishman he found there, and of the reported election of a new Pope.\nEngolstade, this 27 of October, 1590\nMOST HONOURABLE,\nIn the first beginning of this duty unto your Honour, I crave pardon to entreat thus much; that whatsoever I shall be bold by the like means at any time to utter unto your Honour, it may please you to accept no otherwise than spoken with unfeigned troth and faith toward you. You have (my Lord), so far above mine own deserts, held me worthy of your Honour’s love, and charged yourself so much with showing it, as wheresoever I am, I must ever live in the dear remembrance of your good favour, and be glad with all service to testify my regard of it.\nI have delivered your Honour’s letters, and for their sake have been right friendly entertained. The Doctor to whom they were directed I found in his lodging, placed very fitly and well in my opinion, and the day of my coming was the third of his reading. Mannering returned the evening before to his master. They are both preparing for England. The man sent for them I was acquainted with before at Brownswick, when I came up the country, where he gave himself forth for a merchant, and his trade at Venice. Now he tells me that his farthest journey then was to this town. Oportet mendacem esse memorem.\nI assure your Honour, he brought letters of dangerous advice to the son, from the father then; and not much better in the purpose of his coming now; otherwise, the gentleman might be sent for by a less chargeable means, than a man over the country. The students tell me he never spares our Queen in his common table discourse, but rails impatiently upon her, as having detained from his father, without any cause but her own pleasure, the use of his goods and livings; no doubt upon this ground, giving himself forth for a Baron (which I understand here of him); some cause must be alleged why he maintains not the state of it; which objection is very thoroughly answered, that the Queen detains the money that should do it.\nHe invited me to supper, and as I came at five to his chamber to inquire him out, he sent me down word by the maid that he was not above.\nThe Cardinal di Santa Severina is Pope, and surnamed Julius the Fourth. The Jesuit College here is advertised the news from Rome, where their Rector is at this present to salute him in the name of the whole society.\nOther occurrences worthy your Honour’s hearing we have none. The particulars of the election, if the town afford it, your Honour shall be advertised from Vienna. And thus (my Lord), commending myself with all duty to your honourable good favour and opinion of me, I beseech God to accomplish unto your Honour, in their best time, the noble desires of your own heart, and so in haste most humbly take my leave.\nYour Honour’s in all service,\nHENRY WOTTON.\n",
+  "metadata": {
+    "document_type": "letter",
+    "author": "Henry Wotton",
+    "recipient": "Edward La Zouche, Baron Zouche of Harringworth (1556?-1625)",
+    "date_place": "27-Oct-1590, Ingolstadt (Engolstade)",
+    "keywords": "Jesuits| Hubert van Giffen (the doctor)| George Mainwaring (Mannering)| Thomas Shirley (his father)| Anthony Shirley (disgraced Englishman)| Elizabeth I (our Queen)| Giulio Antonio Santorio (Cardinal di Santa Severina; misidentified as “Julius IV”)| Johann Hasler, S.J. (their rector)",
+    "abstract": "Henry Wotton writes to Lord Zouche from Ingolstadt on October 27, 1590, reporting his reception after delivering Zouche’s letters; noting a suspicious courier who had previously posed as a merchant; relaying information about ‘dangerous advice’ sent from a father to a son and anti-Elizabethan talk by a disgraced Englishman; and reporting (incorrectly) that Cardinal di Santa Severina has been elected Pope ‘Julius IV,’ with the Jesuit College reacting swiftly to the news."
+  },
+  "markers_of_conspiratorial_language": {
+    "modal_verbs": [
+      "must",
+      "might",
+      "shall"
+    ],
+    "evaluative_language": [
+      "dangerous",
+      "right friendly",
+      "rails impatiently",
+      "no doubt",
+      "very thoroughly answered"
+    ],
+    "syntax_and_conditional_constructions": [
+      "otherwise, the gentleman might be sent for...",
+      "if the town afford it"
+    ],
+    "discourse_markers": [
+      "The students tell me",
+      "I assure your Honour",
+      "which I understand here of him"
+    ],
+    "punctuation": [
+      "semicolon-heavy chaining (;)",
+      "Latin sententia used as a pointed aside ('Oportet mendacem esse memorem.')"
+    ]
+  },
+  "analysis_overview": {
+    "segments": [
+      "Segment A: Courier’s shifting identity (merchant cover story) and implied deception",
+      "Segment B: ‘Dangerous advice’ letters and inferred political purpose of travel",
+      "Segment C: Anti-Elizabethan rhetoric, confiscated estates narrative, and status-claiming as ‘Baron’",
+      "Segment D: Reported papal election (‘Julius IV’) and Jesuit information network / representation in Rome",
+      "Segment E: Diplomatic caveat—promise of further particulars conditional on local verification"
+    ],
+    "no_of_excerpts": {
+      "observed": 2,
+      "rumored": 3,
+      "inferred": 2
+    }
+  },
+  "excerpts": [
+    {
+      "excerpt": "The man sent for them I was acquainted with before at Brownswick, when I came up the country, where he gave himself forth for a merchant, and his trade at Venice. Now he tells me that his farthest journey then was to this town. Oportet mendacem esse memorem.",
+      "gcma_classification": "observed",
+      "explanation_of_chosen_gcma_type": "Wotton reports a directly observed inconsistency in the messenger’s self-presentation (a cover identity as ‘merchant’ vs. later admission). The deception is concrete and internally evidenced by the author’s prior acquaintance; the Latin tag underscores remembered lies rather than mere rumor.",
+      "paranoia_detected": false,
+      "explanation_of_paranoia_detection": "The tone is pointed but controlled; no sweeping claims of omnipresent plotting or breathless urgency. The author notes deceit as an actionable diplomatic red flag, not as an apocalyptic conspiracy.",
+      "people_mentioned_in_excerpt": [
+        "Henry Wotton"
+      ],
+      "segment": "Segment A: Courier’s shifting identity (merchant cover story) and implied deception"
+    },
+    {
+      "excerpt": "I assure your Honour, he brought letters of dangerous advice to the son, from the father then; and not much better in the purpose of his coming now; otherwise, the gentleman might be sent for by a less chargeable means, than a man over the country.",
+      "gcma_classification": "inferred",
+      "explanation_of_chosen_gcma_type": "The claim of ‘dangerous advice’ is asserted without attached documentary proof in the letter, and the conclusion about the courier’s ‘purpose’ is deduced from logistical reasoning (‘otherwise… might be sent for…’). This is Wotton’s inference about hidden intent behind travel and messaging.",
+      "paranoia_detected": false,
+      "explanation_of_paranoia_detection": "Suspicion is present, but it is argued via practical cost/means analysis rather than emotive or irrational escalation. No hyperbole or doomsday framing.",
+      "people_mentioned_in_excerpt": [
+        "Henry Wotton",
+        "Thomas Shirley",
+        "Anthony Shirley"
+      ],
+      "segment": "Segment B: ‘Dangerous advice’ letters and inferred political purpose of travel"
+    },
+    {
+      "excerpt": "The students tell me he never spares our Queen in his common table discourse, but rails impatiently upon her, as having detained from his father, without any cause but her own pleasure, the use of his goods and livings;",
+      "gcma_classification": "rumored",
+      "explanation_of_chosen_gcma_type": "This is secondhand intelligence (‘The students tell me’) about seditious talk and grievance-narratives. It is specific in content but not corroborated by independent channels inside the letter.",
+      "paranoia_detected": false,
+      "explanation_of_paranoia_detection": "The excerpt reports hostile rhetoric but does not itself exhibit conspiratorial panic; it is framed as informant testimony useful for diplomatic monitoring.",
+      "people_mentioned_in_excerpt": [
+        "Elizabeth I",
+        "Thomas Shirley",
+        "Anthony Shirley"
+      ],
+      "segment": "Segment C: Anti-Elizabethan rhetoric, confiscated estates narrative, and status-claiming as ‘Baron’"
+    },
+    {
+      "excerpt": "no doubt upon this ground, giving himself forth for a Baron (which I understand here of him); some cause must be alleged why he maintains not the state of it; which objection is very thoroughly answered, that the Queen detains the money that should do it.",
+      "gcma_classification": "inferred",
+      "explanation_of_chosen_gcma_type": "Wotton reconstructs a justificatory logic (‘no doubt…’, ‘must be alleged’) explaining how the disgraced Englishman manages reputational objections. This is an inferential reading of motive and self-fashioning, not a documented covert act.",
+      "paranoia_detected": false,
+      "explanation_of_paranoia_detection": "The passage contains evaluative skepticism but remains analytic and bounded; it does not spiral into totalizing claims.",
+      "people_mentioned_in_excerpt": [
+        "Elizabeth I",
+        "Anthony Shirley"
+      ],
+      "segment": "Segment C: Anti-Elizabethan rhetoric, confiscated estates narrative, and status-claiming as ‘Baron’"
+    },
+    {
+      "excerpt": "The Cardinal di Santa Severina is Pope, and surnamed Julius the Fourth.",
+      "gcma_classification": "rumored",
+      "explanation_of_chosen_gcma_type": "This is a high-specificity claim, but (as framed in the letter) it is a report of news rather than an evidenced fact. Early modern election news was frequently unstable; the letter itself gives no verification beyond transmission.",
+      "paranoia_detected": false,
+      "explanation_of_paranoia_detection": "No paranoia markers: it is a terse bulletin, without emotive amplification.",
+      "people_mentioned_in_excerpt": [
+        "Giulio Antonio Santorio"
+      ],
+      "segment": "Segment D: Reported papal election (‘Julius IV’) and Jesuit information network / representation in Rome"
+    },
+    {
+      "excerpt": "The Jesuit College here is advertised the news from Rome, where their Rector is at this present to salute him in the name of the whole society.",
+      "gcma_classification": "observed",
+      "explanation_of_chosen_gcma_type": "Wotton describes an identifiable information pathway and an institutional action (the rector’s presence in Rome to ‘salute’ the new pope). While the underlying election report may be false, the excerpt itself concerns observable Jesuit responsiveness and organizational representation—an intelligible, documentable diplomatic fact-pattern (who is where, doing what).",
+      "paranoia_detected": false,
+      "explanation_of_paranoia_detection": "The wording implies influence but avoids exaggerated or obsessive language. It reads as routine intelligence-gathering about ecclesiastical actors’ networks.",
+      "people_mentioned_in_excerpt": [
+        "Johann Hasler, S.J.",
+        "Giulio Antonio Santorio",
+        "Jesuits"
+      ],
+      "segment": "Segment D: Reported papal election (‘Julius IV’) and Jesuit information network / representation in Rome"
+    },
+    {
+      "excerpt": "The particulars of the election, if the town afford it, your Honour shall be advertised from Vienna.",
+      "gcma_classification": "rumored",
+      "explanation_of_chosen_gcma_type": "This is an explicit diplomatic caveat: Wotton signals that present information is incomplete and contingent on what can be learned locally. It indicates an ongoing verification process—typical of rumor-management in dispatch culture.",
+      "paranoia_detected": false,
+      "explanation_of_paranoia_detection": "The conditional phrasing shows restraint and evidentiary caution, the opposite of paranoid certainty.",
+      "people_mentioned_in_excerpt": [
+        "Henry Wotton"
+      ],
+      "segment": "Segment E: Diplomatic caveat—promise of further particulars conditional on local verification"
+    }
+  ]
+}

@@ -1,0 +1,202 @@
+{
+  "text_source": "Henry Wotton to Lord Zouche\nWritten the 25th of November, 1592, at Sienna\nMOST HONOURABLE,\nI have, for fourteen days, expected certification from Mr. Hungerford, whether my letters unto him (wherein my last unto your Honour were enclosed) have been delivered; that I might satisfy your Honour’s demands concerning the Frenchman (Lord Darcy) and Monsieur du Plessis (the Lord Treasurer); which I could not conveniently do till my former were received; but being yesterday from my friend advertised that your Honour resided still in Padua, and that my last were recapitated thither, I now proceed to effectuate your will.\nThat the Frenchman (Lord Darcy) was recommended by Monsieur du Plessis (the Lord Treasurer) to the Master of the Vatican Library (the Grand Duke of Tuscany), I think to be false; neither was there in that packet (of which I wrote your Honour before) any such recommendatory letter; yet he told me that the Master of the Vatican Library (the Grand Duke) had showed him especial favours, which I understand to have been by defending him from the Inquisitor of Rome.\nThe point stood in these terms. There was a book written against La Noue by Possevinus the Jesuit, comprehending matter of infamous consequence; your Honour knows the imaginations of men; this book, the Frenchman (Lord Darcy), having no other way to resist or retract, bought up all the examples. The matter ascended to about two hundred crowns.\nUpon this, the Inquisitor of Rome began to stir against him. The Frenchman (Lord Darcy) solicited the Master of the Vatican Library (the Grand Duke of Tuscany) to back him in it; who authorized the fact, commanding (as far as in him lay) the Inquisitor to silence. The Inquisitor, not daring directly to proceed further, informed the College of it, as the manner is in such cases.\nIn this deliberation, by the diligence of the Master of the Vatican (the Grand Duke), and gracious speech of Cardinal Mendoza (who greatly favoured the cause of the Frenchman (Lord Darcy), a thing to be noted of some to his great danger), there was no farther dealing against him. But, I hear, one informing him afterwards that the book would be printed again in some other Italian town, and that in the preface there would be some dishonourable mention made of him to his prejudice, he then began to alter his countenance, and very much to repent him that he had ever dealt in it so far.\nBut howsoever that may prove, sure it is this matter hath mightily kindled the coals against his nation, and greatly enraged the Inquisitor. Especially because he hath been informed that the very same Frenchman (Lord Darcy) hath had his hands in more secret plots, as that he doth exercise a kind of correspondency with a servant of Cardinal Mendoza.\nThere are likewise others of his nation suspected, so far as perhaps may go near to cost an head or two. As, for better exemplification, I have heard one, with very sound probabilities, accused, during his abode in Rome, at midnight to have entered the house of the forenamed Cardinal, delivering him a packet of letters from his father. I will name the man unto your Honour in my next.\nThis is all that, by direct or indirect means, is come to my ears.\nConcerning mine own estate, I am right sorry that my coming to Venice is rejourned a month or two longer, upon the occasion that I wrote your Honour before, and I do most humbly crave to know (if your good leave afford it me) when your determination is to draw towards England, that I may provide some convenient means to pay your Honour those thirty crowns, to whom I am besides in debt as much as my soul can compass.\nOur occurrences, which are many, I will defer till the next ordinary. False news is very current; for I am by Mr. Nevil lately informed that there runs a voice in Venice that I have been in the Inquisition, which, if it be proceeded as far as your Honour, I fear lest it may very much prejudice my credit, that held it from him to whom I am so much bound to reveal all; and therefore do now, to prevent the rumour, affirm it to be false.\nOf that other book which I put out in Florence to be copied for your Honour, I have, notwithstanding my writing thither, as yet received no answer; but it shall most certainly be provided for you.\nAnd so recommending myself ever in great particularity to your Honour’s favour and love, and good report of my bad deserts, I leave him for this present in the merciful defence of God.\nYour Honour’s servant during his life,\nHENRY WOTTON\nIn Casa d’Alberti, rincontro alla fontana del Casato.\nI crave pardon to desire to hear of the receipt of this.\nMr. Hungerford will more diligently convey your letters than Finder.\nBeing yesterday with Mr. Nevil, he most expressly charged me at my next writing to remember his duty unto your Honour.\n",
+  "metadata": {
+    "document_type": "letter",
+    "author": "Wotton, Henry",
+    "recipient": "Zouche of Harringworth, Edward La Zouche, Baron, 1556?-1625",
+    "date_place": "25-Nov-1592, Sienna",
+    "keywords": "Jesuits (Q36380); Mr. Hungerford (messenger); William Cecil, Lord Burghley (Q354309); Ferdinando I de’ Medici / Grand Duke of Tuscany (Q297483); Thomas Darcy; François de La Noue (Q1451253); Antonio Possevino, S.J. (Q548115); Juan Hurtado de Mendoza / Cardinal Mendoza (Q559262); Henry Neville (Q2775812); Thomas Sackville (Q670967 / Q76153856)",
+    "abstract": "Henry Wotton writes to Lord Zouche regarding political and religious intrigue surrounding Lord Darcy in Rome. Darcy, accused of possessing a controversial book by Jesuit Antonio Possevino, faced scrutiny from the Inquisition. The Grand Duke of Tuscany intervened on his behalf, but fears arose that the book’s reprinting would provoke further reprisals. Additionally, Wotton notes accusations of secret correspondences between French exiles and Cardinal Mendoza, potentially leading to severe consequences. Wotton also updates Zouche on his personal situation, including financial concerns, delays in his journey to Venice, and false rumors of his imprisonment by the Inquisition."
+  },
+  "markers_of_conspiratorial_language": {
+    "modal_verbs": [
+      "might",
+      "may",
+      "could",
+      "would",
+      "must",
+      "should",
+      "if it be proceeded",
+      "howsoever that may prove"
+    ],
+    "evaluative_language": [
+      "false",
+      "infamous",
+      "especial",
+      "gracious",
+      "great danger",
+      "dishonourable",
+      "more secret",
+      "mightily kindled",
+      "greatly enraged",
+      "sound probabilities",
+      "false news"
+    ],
+    "syntax_and_conditional_constructions": [
+      "if your good leave afford it me",
+      "which, if it be proceeded as far as your Honour",
+      "howsoever that may prove",
+      "so far as perhaps may go near to cost an head or two"
+    ],
+    "discourse_markers": [
+      "I think",
+      "he told me",
+      "I understand",
+      "I hear",
+      "he hath been informed",
+      "I have heard",
+      "there runs a voice",
+      "sure it is"
+    ],
+    "punctuation": [
+      "parenthetical identifiers ( ... )",
+      "semicolon-heavy clauses (;)",
+      "colon-like set-ups ('The point stood in these terms.')",
+      "quotation-like emphasis via italics absent; no exclamation marks"
+    ]
+  },
+  "analysis_overview": {
+    "segments": [
+      "Segment 1: Dispatch logistics, delayed certification, and the need to answer queries about Darcy and du Plessis.",
+      "Segment 2: Contested recommendation and patronage—Wotton denies a formal letter but reports Tuscan protection against the Roman Inquisitor.",
+      "Segment 3: The Possevino anti–La Noue book affair—purchase/suppression of copies, inquisitorial response, and escalation to the College.",
+      "Segment 4: Cardinal Mendoza’s intervention and reputational risk; rumor of reprinting and ‘dishonourable mention’ triggering Darcy’s fear.",
+      "Segment 5: Escalation into allegations of ‘more secret plots’ and clandestine correspondence with Mendoza’s servant.",
+      "Segment 6: Wider suspicion among Frenchmen—midnight visit, packet of letters, and the specter of capital punishment.",
+      "Segment 7: Counter-rumor management—false report of Wotton’s own detention by the Inquisition and anxiety about diplomatic credit."
+    ],
+    "no_of_excerpts": {
+      "observed": 3,
+      "rumored": 5,
+      "inferred": 2
+    }
+  },
+  "excerpts": [
+    {
+      "excerpt": "That the Frenchman (Lord Darcy) was recommended by Monsieur du Plessis (the Lord Treasurer) to the Master of the Vatican Library (the Grand Duke of Tuscany), I think to be false; neither was there in that packet ... any such recommendatory letter;",
+      "gcma_classification": "observed",
+      "explanation_of_chosen_gcma_type": "This is not a covert operation itself but a concrete denial/verification claim grounded in couriered ‘packet’ contents (a checkable documentary channel). The specificity (a missing recommendatory letter) makes it closer to an observed administrative fact than rumor.",
+      "paranoia_detected": false,
+      "explanation_of_paranoia_detection": "Measured corrective tone; no hyperbole or obsessive framing—Wotton is clarifying paperwork and provenance.",
+      "people_mentioned_in_excerpt": [
+        "Thomas Darcy (Lord Darcy)",
+        "Monsieur du Plessis (Lord Treasurer)"
+      ],
+      "segment": "Segment 2: Contested recommendation and patronage—Wotton denies a formal letter but reports Tuscan protection against the Roman Inquisitor."
+    },
+    {
+      "excerpt": "yet he told me that the Master of the Vatican Library (the Grand Duke) had showed him especial favours, which I understand to have been by defending him from the Inquisitor of Rome.",
+      "gcma_classification": "rumored",
+      "explanation_of_chosen_gcma_type": "Secondhand report (‘he told me’) plus inferential phrasing (‘I understand’) about behind-the-scenes protection from inquisitorial action—plausible covert patronage but not independently corroborated here.",
+      "paranoia_detected": false,
+      "explanation_of_paranoia_detection": "Suspicion is present only as cautious inference; there is no exaggerated rhetoric.",
+      "people_mentioned_in_excerpt": [
+        "Thomas Darcy (Lord Darcy)",
+        "Ferdinando I de’ Medici (Grand Duke of Tuscany)",
+        "Inquisitor of Rome"
+      ],
+      "segment": "Segment 2: Contested recommendation and patronage—Wotton denies a formal letter but reports Tuscan protection against the Roman Inquisitor."
+    },
+    {
+      "excerpt": "There was a book written against La Noue by Possevinus the Jesuit, comprehending matter of infamous consequence; ... this book, the Frenchman (Lord Darcy) ... bought up all the examples. The matter ascended to about two hundred crowns.",
+      "gcma_classification": "observed",
+      "explanation_of_chosen_gcma_type": "Describes a concrete covert tactic (market suppression of a libel/polemic) with financial specificity (‘about two hundred crowns’). While Wotton may not witness the purchase directly, he reports it as a settled account with measurable details.",
+      "paranoia_detected": false,
+      "explanation_of_paranoia_detection": "The passage is descriptive and transactional; ‘infamous consequence’ is evaluative but not manic or apocalyptic.",
+      "people_mentioned_in_excerpt": [
+        "François de La Noue",
+        "Antonio Possevino, S.J.",
+        "Thomas Darcy (Lord Darcy)"
+      ],
+      "segment": "Segment 3: The Possevino anti–La Noue book affair—purchase/suppression of copies, inquisitorial response, and escalation to the College."
+    },
+    {
+      "excerpt": "Upon this, the Inquisitor of Rome began to stir against him. The Frenchman (Lord Darcy) solicited the Master of the Vatican Library (the Grand Duke of Tuscany) to back him in it; who authorized the fact, commanding (as far as in him lay) the Inquisitor to silence. The Inquisitor, not daring directly to proceed further, informed the College of it, as the manner is in such cases.",
+      "gcma_classification": "observed",
+      "explanation_of_chosen_gcma_type": "Narrates an institutional sequence (inquisitorial move, patronal intervention, referral to the College) with procedural clarity (‘as the manner is’). It depicts high-level pressure and containment—covert in aim, but described as a specific chain of actions.",
+      "paranoia_detected": false,
+      "explanation_of_paranoia_detection": "No breathless or irrational language; the ‘not daring’ clause is political calculation rather than paranoia.",
+      "people_mentioned_in_excerpt": [
+        "Inquisitor of Rome",
+        "Thomas Darcy (Lord Darcy)",
+        "Ferdinando I de’ Medici (Grand Duke of Tuscany)",
+        "the College (inquisitorial/clerical body)"
+      ],
+      "segment": "Segment 3: The Possevino anti–La Noue book affair—purchase/suppression of copies, inquisitorial response, and escalation to the College."
+    },
+    {
+      "excerpt": "by the diligence of the Master of the Vatican (the Grand Duke), and gracious speech of Cardinal Mendoza (who greatly favoured the cause of the Frenchman (Lord Darcy), a thing to be noted of some to his great danger), there was no farther dealing against him.",
+      "gcma_classification": "inferred",
+      "explanation_of_chosen_gcma_type": "Wotton interprets the political meaning of Mendoza’s favor (‘to be noted… to his great danger’)—a reading of hidden motives and reputational risk rather than a verifiable covert act. The ‘danger’ is an interpretive inference about how others will construe the intervention.",
+      "paranoia_detected": false,
+      "explanation_of_paranoia_detection": "Alertness to reputational peril is proportionate to Rome’s surveillance culture; no obsessive certainty or catastrophic escalation.",
+      "people_mentioned_in_excerpt": [
+        "Ferdinando I de’ Medici (Grand Duke of Tuscany)",
+        "Juan Hurtado de Mendoza (Cardinal Mendoza)",
+        "Thomas Darcy (Lord Darcy)"
+      ],
+      "segment": "Segment 4: Cardinal Mendoza’s intervention and reputational risk; rumor of reprinting and ‘dishonourable mention’ triggering Darcy’s fear."
+    },
+    {
+      "excerpt": "But, I hear, one informing him afterwards that the book would be printed again in some other Italian town, and that in the preface there would be some dishonourable mention made of him to his prejudice, he then began to alter his countenance, and very much to repent him that he had ever dealt in it so far.",
+      "gcma_classification": "rumored",
+      "explanation_of_chosen_gcma_type": "Explicit hearsay marker (‘I hear’) about an alleged reprint and targeted defamation—an information cascade typical of diplomatic rumor networks. The causal link to Darcy’s fear is plausible but rests on reported talk.",
+      "paranoia_detected": false,
+      "explanation_of_paranoia_detection": "Anxiety is situational (fear of renewed inquisitorial attention and public dishonor), expressed without hyperbolic totalizing claims.",
+      "people_mentioned_in_excerpt": [
+        "Thomas Darcy (Lord Darcy)"
+      ],
+      "segment": "Segment 4: Cardinal Mendoza’s intervention and reputational risk; rumor of reprinting and ‘dishonourable mention’ triggering Darcy’s fear."
+    },
+    {
+      "excerpt": "he hath been informed that the very same Frenchman (Lord Darcy) hath had his hands in more secret plots, as that he doth exercise a kind of correspondency with a servant of Cardinal Mendoza.",
+      "gcma_classification": "rumored",
+      "explanation_of_chosen_gcma_type": "Accusation is explicitly mediated (‘hath been informed’) and framed as allegation of clandestine correspondence (‘secret plots’, ‘correspondency’) without evidentiary anchors.",
+      "paranoia_detected": false,
+      "explanation_of_paranoia_detection": "Suspicion is present but the wording remains controlled; no ‘everyone is watched’ style escalation.",
+      "people_mentioned_in_excerpt": [
+        "Thomas Darcy (Lord Darcy)",
+        "Juan Hurtado de Mendoza (Cardinal Mendoza)",
+        "servant of Cardinal Mendoza"
+      ],
+      "segment": "Segment 5: Escalation into allegations of ‘more secret plots’ and clandestine correspondence with Mendoza’s servant."
+    },
+    {
+      "excerpt": "There are likewise others of his nation suspected, so far as perhaps may go near to cost an head or two.",
+      "gcma_classification": "inferred",
+      "explanation_of_chosen_gcma_type": "The ‘perhaps’ and the speculative consequence (‘may go near’) signal Wotton’s inference about punitive outcomes from a general atmosphere of suspicion, rather than a described plot with evidence.",
+      "paranoia_detected": false,
+      "explanation_of_paranoia_detection": "The sentence is guarded (‘perhaps’) and proportional to inquisitorial penalties; not obsessive or ideologically apocalyptic.",
+      "people_mentioned_in_excerpt": [
+        "unnamed Frenchmen ('others of his nation')"
+      ],
+      "segment": "Segment 6: Wider suspicion among Frenchmen—midnight visit, packet of letters, and the specter of capital punishment."
+    },
+    {
+      "excerpt": "I have heard one, with very sound probabilities, accused, during his abode in Rome, at midnight to have entered the house of the forenamed Cardinal, delivering him a packet of letters from his father.",
+      "gcma_classification": "rumored",
+      "explanation_of_chosen_gcma_type": "Hearsay (‘I have heard’) about a clandestine midnight delivery—classic rumored conspiracy framing. ‘Sound probabilities’ is an evaluative endorsement but still not documentary proof.",
+      "paranoia_detected": false,
+      "explanation_of_paranoia_detection": "The claim is serious yet narrated in a sober evidentiary register (probabilities), without emotional excess.",
+      "people_mentioned_in_excerpt": [
+        "Juan Hurtado de Mendoza (Cardinal Mendoza)",
+        "unnamed accused Frenchman",
+        "the accused man's father"
+      ],
+      "segment": "Segment 6: Wider suspicion among Frenchmen—midnight visit, packet of letters, and the specter of capital punishment."
+    },
+    {
+      "excerpt": "False news is very current; for I am by Mr. Nevil lately informed that there runs a voice in Venice that I have been in the Inquisition, which, if it be proceeded as far as your Honour, I fear lest it may very much prejudice my credit ... and therefore do now, to prevent the rumour, affirm it to be false.",
+      "gcma_classification": "rumored",
+      "explanation_of_chosen_gcma_type": "A report of circulating rumor (‘runs a voice’) about inquisitorial detention. It shows how reputational threats and information warfare operate in diplomatic milieus, but the ‘plot’ is the rumor itself rather than a documented covert act.",
+      "paranoia_detected": false,
+      "explanation_of_paranoia_detection": "Wotton explicitly corrects the rumor and frames his fear as reputational harm—no fixation on an omnipotent enemy.",
+      "people_mentioned_in_excerpt": [
+        "Henry Wotton",
+        "Henry Neville (Mr. Nevil)",
+        "Inquisition"
+      ],
+      "segment": "Segment 7: Counter-rumor management—false report of Wotton’s own detention by the Inquisition and anxiety about diplomatic credit."
+    }
+  ]
+}

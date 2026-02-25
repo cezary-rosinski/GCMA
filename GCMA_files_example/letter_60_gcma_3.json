@@ -1,0 +1,270 @@
+{
+  "text_source": "To Lord Zouche\n(Written at Sienna, December 3, 1592)\nMost Honourable Lord,\nIn my last unto your Honour from this town, I made answer to the commandment of your letters received in Florence eight days before my departing thence. The case required close proceeding, which made me use such a manner, as I cannot be understood without receipt of all my former from Sienna. So that upon doubt lest some have miscarried, I have in this included a post-cipher, serving for the letter that I sent by our last ordinary, which was enclosed in one to Mr. Hungerford. I find his means better than that of Pinder.\nIf your Honour has occasion further to touch any of those points (pleasing him), it shall not be amiss to use the same names. I do in this make haste, being written by the extraordinary; which is here our best course, because otherwise our packets breathe in Florence from Wednesday noon to Sunday morning; so disconvenient is the postage in towns di passaggio, as they term them.\nI cannot keep from your Honour that I lately have received information that there are two books written in Italy against my Lord Treasurer, the one in Latin, the other in our vulgar. They were printed in Rome and thought to proceed from one Banes, who is an attendant of our Cardinal, and with whom certain English are run too deep in correspondency. I have about that matter much to deliver in your Honour’s ear I dare not trust; yet this I will venture to signify, that I conjecture there was lately from hence dispatched a man of purpose to obtain an example of those books in Rome, who went upon the Frenchman’s (Lord Darcy’s) charges, of whom I advertised your Honour in my last, and now in the enclosed cipher. This I do hazardously, that your Honour may have it while the action is warm.\nConcerning this point, there run certain other suspicions, in part dependent upon it, and partly consequent; which it hath happened unto me to look into with the rest, and hath occasioned me to change my resolution of keeping secret the conference I had with Robert Bellarmine during my abode in Rome, signified your Honour in my first from Florence, and as yet to no other person living.\nMy reasons are two. First, because it can import me no danger; my second, having proceeded no further with him than to ordinary talk in matter of learning, and besides, as a poor Dutchman. Secondly, I find some (that think their badness secret) so likely to be deceived, as I begin to confess all, fearing lest whatsoever is close has shortly the name of ill; to which estate I see things receive an inclination. In this, your Honour’s advice is humbly desired.\nConcerning other points of my estate, I depend upon letters out of England, and am till then nailed in Tuscany. Of my good Lord’s determinations, with his pardon of my boldness, I shall be most glad to hear.\nWe have for matter of news few effects, but mighty expectations; for it is thought the next promotion at Rome will be very numerous. The two younger princes of Bavaria, Philip, Bishop of Regensburg, and his brother Ferdinando, were seen here this last Friday. They supped with the governor, and dined with the Bailo and departed the next day toward Rome. Their entertainment was gallant here, and the like commanded through all towns of his Highness’s estate, so that we are put into a bisbiglio, and some say, that between the house of Medici and Bavaria there is a match in hand; Maria Medici, the Duke’s niece, doth lose years.\nThese two princes were accompanied with two Jesuits, who do only sit at their table and suffer ——; a regularity now become the companion of a prince. Out of England, I have very lately received nothing to par—\nYour Honour’s servant,\nHenry Wotton\n",
+  "metadata": {
+    "document_type": "letter",
+    "author": "Wotton, Henry",
+    "recipient": "Zouche of Harringworth, Edward La Zouche, Baron, 1556?-1625",
+    "date_place": "3-Dec-1592, Sienna",
+    "keywords": "Jesuits@https://www.wikidata.org/wiki/Q36380$Jesuits| Mr. Hungerford (messenger)$Hungerford| Thomas Darcy@https://www.wikidata.org/wiki/Q7788853$Frenchman| Robert Bellarmine@https://www.wikidata.org/wiki/Q298664$Robert Bellarmine| William Cecil, Lord Burghley@https://www.wikidata.org/wiki/Q354309$my Lord Treasurer| Banes$Banes, who is an attendant of our Cardinal| Philipp of Bavaria@https://www.wikidata.org/wiki/Q91763$Philip Bishop van Regenspurg| Ferdinand of Bavaria@https://www.wikidata.org/wiki/Q63249$his brother Ferdinando| Marie de' Medici@https://www.wikidata.org/wiki/Q182021$Maria Medici, the Duke’s niece| Bailo (Venetian official )$Bailo",
+    "abstract": "Henry Wotton writes from Sienna to Lord Zouche, discussing encrypted correspondence and intercepted letters. He informs Zouche of two books published in Italy against the Lord Treasurer, allegedly connected to a Catholic network involving English contacts. He also describes his recent interactions with Cardinal Robert Bellarmine and his hesitancy about revealing their conversation. Additionally, he comments on European political affairs, including a potential marriage alliance between the Medici and Bavaria, and notes the presence of Jesuits at the courts of Bavarian princes."
+  },
+  "markers_of_conspiratorial_language": {
+    "modal_verbs": [
+      "can",
+      "shall",
+      "may",
+      "will"
+    ],
+    "evaluative_language": [
+      "close proceeding",
+      "run too deep",
+      "hazardously",
+      "badness",
+      "ill",
+      "gallant",
+      "regularity"
+    ],
+    "syntax_and_conditional_constructions": [
+      "lest some have miscarried",
+      "because otherwise",
+      "upon doubt lest",
+      "fearing lest whatsoever is close"
+    ],
+    "discourse_markers": [
+      "I have received information",
+      "thought to proceed",
+      "I conjecture",
+      "there run certain other suspicions",
+      "it is thought",
+      "some say"
+    ],
+    "punctuation": [
+      "parenthetical asides (pleasing him)",
+      "dashes/omission ‘——’",
+      "semicolon used to hedge/qualify",
+      "colon-like framing of reasons ('My reasons are two. First... Secondly...')"
+    ]
+  },
+  "analysis_overview": {
+    "segments": [
+      "Segment 1 — Ciphering, cover names, and postal vulnerability (Sienna/Florence dispatch logistics)",
+      "Segment 2 — Books against the Lord Treasurer; suspected Catholic/English correspondence network",
+      "Segment 3 — Targeted procurement mission to Rome (Lord Darcy’s charges) and urgency of intelligence",
+      "Segment 4 — Cascading suspicions; withholding/considering disclosure of the Bellarmine conference",
+      "Segment 5 — Reflexive suspicion about secrecy (‘badness secret’) and reputational contagion of ‘close’ dealings",
+      "Segment 6 — Rome promotions and dynastic/marriage rumors (Medici–Bavaria) amid court ‘bisbiglio’",
+      "Segment 7 — Jesuit presence in Bavarian princely entourage and insinuations of confessional counsel"
+    ],
+    "no_of_excerpts": {
+      "observed": 8,
+      "rumored": 5,
+      "inferred": 4
+    }
+  },
+  "excerpts": [
+    {
+      "excerpt": "I have in this included a post-cipher, serving for the letter that I sent by our last ordinary, which was enclosed in one to Mr. Hungerford.",
+      "gcma_classification": "observed",
+      "explanation_of_chosen_gcma_type": "Observed covert communicative practice: the author explicitly states he is enclosing a post-cipher tied to a prior dispatch and names the courier channel (Hungerford). This is a concrete operational measure against interception, typical of ambassadorial tradecraft rather than mere inference.",
+      "paranoia_detected": false,
+      "explanation_of_paranoia_detection": "The tone is procedural and logistical (how to secure packets), without hyperbole or a sense of omnipresent enemies.",
+      "people_mentioned_in_excerpt": [
+        "Henry Wotton",
+        "Mr. Hungerford"
+      ],
+      "segment": "Segment 1 — Ciphering, cover names, and postal vulnerability (Sienna/Florence dispatch logistics)"
+    },
+    {
+      "excerpt": "If your Honour has occasion further to touch any of those points (pleasing him), it shall not be amiss to use the same names.",
+      "gcma_classification": "observed",
+      "explanation_of_chosen_gcma_type": "Observed instruction for continued use of code-names (‘the same names’) to maintain a shared cipher/cover system. The excerpt signals an agreed protocol, a hallmark of covert diplomatic correspondence.",
+      "paranoia_detected": false,
+      "explanation_of_paranoia_detection": "Cautious but not emotionally escalated; it reads as standard operational security.",
+      "people_mentioned_in_excerpt": [
+        "Henry Wotton",
+        "Lord Zouche"
+      ],
+      "segment": "Segment 1 — Ciphering, cover names, and postal vulnerability (Sienna/Florence dispatch logistics)"
+    },
+    {
+      "excerpt": "otherwise our packets breathe in Florence from Wednesday noon to Sunday morning",
+      "gcma_classification": "observed",
+      "explanation_of_chosen_gcma_type": "Observed vulnerability window in the courier chain (‘packets breathe’), i.e., linger and are exposed to inspection. This is factual description of postal practice in transit towns, a concrete risk factor motivating concealment.",
+      "paranoia_detected": false,
+      "explanation_of_paranoia_detection": "Metaphorical phrasing, but not alarmist; it describes delay and exposure as a practical problem.",
+      "people_mentioned_in_excerpt": [
+        "Henry Wotton"
+      ],
+      "segment": "Segment 1 — Ciphering, cover names, and postal vulnerability (Sienna/Florence dispatch logistics)"
+    },
+    {
+      "excerpt": "I lately have received information that there are two books written in Italy against my Lord Treasurer",
+      "gcma_classification": "rumored",
+      "explanation_of_chosen_gcma_type": "Rumor/intelligence report: the claim is explicitly mediated (‘received information’) and lacks direct documentary corroboration in the letter. It is framed as an incoming report rather than personally verified evidence.",
+      "paranoia_detected": false,
+      "explanation_of_paranoia_detection": "The author reports intelligence without apocalyptic framing or uncontrolled affect.",
+      "people_mentioned_in_excerpt": [
+        "Henry Wotton",
+        "William Cecil, Lord Burghley (my Lord Treasurer)"
+      ],
+      "segment": "Segment 2 — Books against the Lord Treasurer; suspected Catholic/English correspondence network"
+    },
+    {
+      "excerpt": "They were printed in Rome and thought to proceed from one Banes, who is an attendant of our Cardinal, and with whom certain English are run too deep in correspondency.",
+      "gcma_classification": "rumored",
+      "explanation_of_chosen_gcma_type": "Rumored conspiracy: attribution is hedged (‘thought to proceed’), and the insinuation of an English Catholic-linked correspondence network is suggestive but not proven. The evaluative phrase ‘run too deep’ amplifies suspicion without supplying verification.",
+      "paranoia_detected": false,
+      "explanation_of_paranoia_detection": "Suspicion is present, but rhetorically contained and compatible with routine counter-intelligence caution.",
+      "people_mentioned_in_excerpt": [
+        "Banes",
+        "Henry Wotton"
+      ],
+      "segment": "Segment 2 — Books against the Lord Treasurer; suspected Catholic/English correspondence network"
+    },
+    {
+      "excerpt": "I have about that matter much to deliver in your Honour’s ear I dare not trust;",
+      "gcma_classification": "inferred",
+      "explanation_of_chosen_gcma_type": "Inferred conspiratorial risk: the author infers interception or betrayal risk (‘I dare not trust’) as the reason for withholding details in writing. The covert intent is deduced from prudential secrecy rather than an externally attested act.",
+      "paranoia_detected": false,
+      "explanation_of_paranoia_detection": "The withholding is calculated and professional, not exaggerated or irrational.",
+      "people_mentioned_in_excerpt": [
+        "Henry Wotton",
+        "Lord Zouche"
+      ],
+      "segment": "Segment 2 — Books against the Lord Treasurer; suspected Catholic/English correspondence network"
+    },
+    {
+      "excerpt": "I conjecture there was lately from hence dispatched a man of purpose to obtain an example of those books in Rome, who went upon the Frenchman’s (Lord Darcy’s) charges",
+      "gcma_classification": "inferred",
+      "explanation_of_chosen_gcma_type": "Inferred conspiracy: ‘I conjecture’ marks deduction. The ‘man of purpose’ and financing (‘charges’) imply a deliberate covert procurement mission, but the author presents it as his inference rather than documented proof.",
+      "paranoia_detected": false,
+      "explanation_of_paranoia_detection": "The language signals uncertainty (conjecture) and avoids sweeping claims.",
+      "people_mentioned_in_excerpt": [
+        "Thomas Darcy (Lord Darcy, ‘the Frenchman’)",
+        "Henry Wotton"
+      ],
+      "segment": "Segment 3 — Targeted procurement mission to Rome (Lord Darcy’s charges) and urgency of intelligence"
+    },
+    {
+      "excerpt": "now in the enclosed cipher. This I do hazardously, that your Honour may have it while the action is warm.",
+      "gcma_classification": "observed",
+      "explanation_of_chosen_gcma_type": "Observed operational behavior: he explicitly places sensitive details in cipher and emphasizes timeliness (‘while the action is warm’), consistent with active intelligence handling.",
+      "paranoia_detected": false,
+      "explanation_of_paranoia_detection": "Urgency is tactical rather than panic; no doomsday rhetoric.",
+      "people_mentioned_in_excerpt": [
+        "Henry Wotton",
+        "Lord Zouche"
+      ],
+      "segment": "Segment 3 — Targeted procurement mission to Rome (Lord Darcy’s charges) and urgency of intelligence"
+    },
+    {
+      "excerpt": "there run certain other suspicions, in part dependent upon it, and partly consequent",
+      "gcma_classification": "rumored",
+      "explanation_of_chosen_gcma_type": "Rumored conspiracies: the phrase ‘there run … suspicions’ points to circulating suspicions without specifying sources or corroboration; it is a classic diplomatic hedge that flags possible covert linkage.",
+      "paranoia_detected": false,
+      "explanation_of_paranoia_detection": "Generalized suspicion, but not emotionally escalated.",
+      "people_mentioned_in_excerpt": [
+        "Henry Wotton"
+      ],
+      "segment": "Segment 4 — Cascading suspicions; withholding/considering disclosure of the Bellarmine conference"
+    },
+    {
+      "excerpt": "to change my resolution of keeping secret the conference I had with Robert Bellarmine during my abode in Rome",
+      "gcma_classification": "observed",
+      "explanation_of_chosen_gcma_type": "Observed covert discretion: Wotton acknowledges a deliberately concealed conference with a prominent ecclesiastical actor (Bellarmine). In the early modern diplomatic field, such private conversations could be politically sensitive, hence the stated secrecy is an observable practice.",
+      "paranoia_detected": false,
+      "explanation_of_paranoia_detection": "He offers measured reasoning (risk assessment), not obsessive fear.",
+      "people_mentioned_in_excerpt": [
+        "Henry Wotton",
+        "Robert Bellarmine"
+      ],
+      "segment": "Segment 4 — Cascading suspicions; withholding/considering disclosure of the Bellarmine conference"
+    },
+    {
+      "excerpt": "as yet to no other person living.",
+      "gcma_classification": "observed",
+      "explanation_of_chosen_gcma_type": "Observed exclusivity of disclosure: the author asserts strict compartmentalization of information, a concrete indicator of controlled intelligence sharing.",
+      "paranoia_detected": false,
+      "explanation_of_paranoia_detection": "The statement is categorical but functions as an accountability marker, not paranoid exaggeration.",
+      "people_mentioned_in_excerpt": [
+        "Henry Wotton",
+        "Lord Zouche"
+      ],
+      "segment": "Segment 4 — Cascading suspicions; withholding/considering disclosure of the Bellarmine conference"
+    },
+    {
+      "excerpt": "I find some (that think their badness secret) so likely to be deceived, as I begin to confess all, fearing lest whatsoever is close has shortly the name of ill;",
+      "gcma_classification": "inferred",
+      "explanation_of_chosen_gcma_type": "Inferred conspiratorial framing: Wotton deduces that certain actors’ ‘badness’ will be exposed and that secrecy itself is becoming suspicious (‘whatsoever is close has … the name of ill’). This is interpretive social diagnosis rather than a documented plot.",
+      "paranoia_detected": false,
+      "explanation_of_paranoia_detection": "There is anxiety about reputational dynamics, but it remains proportional and reflective, without extreme ideological bias or breathless punctuation.",
+      "people_mentioned_in_excerpt": [
+        "Henry Wotton"
+      ],
+      "segment": "Segment 5 — Reflexive suspicion about secrecy (‘badness secret’) and reputational contagion of ‘close’ dealings"
+    },
+    {
+      "excerpt": "In this, your Honour’s advice is humbly desired.",
+      "gcma_classification": "observed",
+      "explanation_of_chosen_gcma_type": "Observed diplomatic control: seeking superior guidance on disclosure norms and risk management reflects ambassadorial codes of conduct and chain-of-command discipline (what may be safely reported, and how).",
+      "paranoia_detected": false,
+      "explanation_of_paranoia_detection": "Deferential, not alarmist.",
+      "people_mentioned_in_excerpt": [
+        "Henry Wotton",
+        "Lord Zouche"
+      ],
+      "segment": "Segment 5 — Reflexive suspicion about secrecy (‘badness secret’) and reputational contagion of ‘close’ dealings"
+    },
+    {
+      "excerpt": "for it is thought the next promotion at Rome will be very numerous.",
+      "gcma_classification": "rumored",
+      "explanation_of_chosen_gcma_type": "Rumored political intelligence: ‘it is thought’ signals common talk rather than confirmed papal decision; promotions at Rome are a typical sphere of rumor with diplomatic consequences (patronage shifts).",
+      "paranoia_detected": false,
+      "explanation_of_paranoia_detection": "No heightened emotionality; it is routine news-gathering language.",
+      "people_mentioned_in_excerpt": [
+        "Henry Wotton"
+      ],
+      "segment": "Segment 6 — Rome promotions and dynastic/marriage rumors (Medici–Bavaria) amid court ‘bisbiglio’"
+    },
+    {
+      "excerpt": "so that we are put into a bisbiglio, and some say, that between the house of Medici and Bavaria there is a match in hand;",
+      "gcma_classification": "rumored",
+      "explanation_of_chosen_gcma_type": "Rumored conspiracy/secret negotiation: the dynastic match is framed as court whispering (‘bisbiglio’, ‘some say’). Marriage diplomacy often involved confidential negotiation; here the author flags it as talk requiring corroboration.",
+      "paranoia_detected": false,
+      "explanation_of_paranoia_detection": "Social gossip is acknowledged as such; no obsessive or doomsday framing.",
+      "people_mentioned_in_excerpt": [
+        "House of Medici",
+        "Bavaria",
+        "Henry Wotton"
+      ],
+      "segment": "Segment 6 — Rome promotions and dynastic/marriage rumors (Medici–Bavaria) amid court ‘bisbiglio’"
+    },
+    {
+      "excerpt": "These two princes were accompanied with two Jesuits",
+      "gcma_classification": "observed",
+      "explanation_of_chosen_gcma_type": "Observed fact (eye-witness style): he reports the princes’ entourage including Jesuits. In confessional Europe this can signal ecclesiastical influence channels alongside secular travel/diplomacy.",
+      "paranoia_detected": false,
+      "explanation_of_paranoia_detection": "Descriptive and restrained.",
+      "people_mentioned_in_excerpt": [
+        "Philip of Bavaria (Bishop of Regensburg)",
+        "Ferdinando of Bavaria",
+        "Jesuits",
+        "Henry Wotton"
+      ],
+      "segment": "Segment 7 — Jesuit presence in Bavarian princely entourage and insinuations of confessional counsel"
+    },
+    {
+      "excerpt": "a regularity now become the companion of a prince.",
+      "gcma_classification": "inferred",
+      "explanation_of_chosen_gcma_type": "Inferred conspiratorial insinuation: the aphoristic evaluation (‘regularity’) suggests a broader pattern of princely governance being guided by religious discipline and clerical counsel. It imputes structural influence rather than documenting a discrete covert act.",
+      "paranoia_detected": false,
+      "explanation_of_paranoia_detection": "Evaluative but not extreme; no sweeping claim of unstoppable conspiracy.",
+      "people_mentioned_in_excerpt": [
+        "Jesuits",
+        "Philip of Bavaria (Bishop of Regensburg)",
+        "Ferdinando of Bavaria"
+      ],
+      "segment": "Segment 7 — Jesuit presence in Bavarian princely entourage and insinuations of confessional counsel"
+    }
+  ]
+}

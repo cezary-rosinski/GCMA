@@ -1,0 +1,115 @@
+{
+  "text_source": "Henry Wotton to Lord Zouche\nWritten the 21st of April, 1591, in Vienna\nMY MOST HONOURED LORD,\nI have this present returned unto your Honour the book of arms and descents. The picture of the States of the Empire sitting in Parliament, which belongs to an empty page toward the end of the Dutch book, is likewise sent withal. Concerning the Steganography, I can by none of those means that I advertised this last week of, pass further than I have, and I am afraid I have gone too far, because in your last letters I find some displeasure. No man is more sorry of his own faults than myself, and especially then when I think to have done well, which I let rest as one of my follies to his love and judgment that hath pardoned many of them.\nThe portraiture of the lust-houses I have not gotten, nor by reason of my short abode here cannot. The reason of failing in my promise is truly this: some eight or nine weeks since I determined to take a painter with me upon the next fair day, which I signified by letter. In the meantime (while I waited on the weather), D. Blotius signified unto me that the Master of his Majesty’s Architecture had it in length, breadth, and height, ready modelled and squared out, with all proportions. I found means quickly to have him moved in my behalf, and myself was present. His answer was unto me that he had lent it out to a certain Italian, who was not as then in Vienna, but to return shortly, upon his first coming home he would meincr gavislich ingedanck sein; those were his very words. I renewed the promise afterwards by others’ means. The Italian was not yet come; yesterday I went myself unto his house in the town, and received answer that he was not in the town, but himself and whole family in a house a mile from hence, where he meant to summer. I walked out unto him, and maintained his promise, who gave me answer, that he had dealt with the Italian, but could not recover it again of him, and besides added that it was a matter of some suspicion; by which word I well perceived that he had it, but without some crowns to still the suspicion I could not come to it.\nSo is the manner. I would willingly (my good Lord) have offered him secretly that which I easily understood to be his desire, but mine own fury hindered me, and I departed from him in such a chafe, as I would not have given a Dutch heller to have saved his life, that had so little regard to save his promise to me, and consequently mine to your Honour; but I excuse him in this point, and desire to have the whole fault laid upon myself, that trusted a fool so far; I use these unreverent words unto your Honour more than beseems me.\nIn my last I advertised the general state and condition of the brothers of the house of Austria, with the incident circumstances. We have since received intelligence of a dangerous matter discovered at Graz, where a massacre of the Lutherans should have been committed, and the complot written in ten sheets of paper, with a Bandito (as some, and the most say, receiving from Rome; others, feigning and devising himself), sent by his servant to the Chapel Master in the Jesuit College, commanding him to deliver it to his own hands.\nThe messenger went unright, and took his way directly to the Chapel Master of the Lutheran side, by error of the word, who read the discourse openly in the Council House, caused the gates to be well guarded, expostulated the matter with the Duke, made the Italian to be drawn in, advertised the Emperor of it by post, and sent the copy withal. His Majesty’s mandate is expected, further we hear not yet.\nThere is a certain English northern man in this town, born at Newcastle, who hath served the King of Denmark, Sweden, and Poland, travelled the Seventeen Provinces, Moscovia, Livonia, and France, been taken prisoner in Spain, cozened by another Englishman in Italy of all his money and apparel, lives now by sweetening of gloves, shall marry with a concubine of the Jesuits, as some say, but as I hear more probably with a common courtesan, upon condition if he can be made burgher of Vienna.\nHe hath lately given up a supplication to the Archduke to be entertained in service, and received a round answer that touches our whole nation, that the Dutch can get no service in England, and the English are like to find the like here: but if he want money to bring him home, or buy him some honest apparel, for the honour of his Queen he shall have so much given him. This answer was sent him yesterday by one of the Duke’s servants.\nHis name is Abraham Miller, of a very low stature, a great drunkard, full of words and lies, not able to keep his own dishonesties close, which he tells with a pride, red-faced; if he come unto your Honour, you may know him by this description.\nAnd thus (my most honoured Lord), craving pardon for the faults of my former letters, which either want of leisure or judgment have been cause of, I leave your Honour to the Almighty’s protection, and myself to the continuance of your friendly love, which I humbly desire.\nYour Honour’s servant,\nHENRY WOTTON\n",
+  "metadata": {
+    "document_type": "letter",
+    "author": "Wotton, Henry",
+    "recipient": "Zouche of Harringworth, Edward La Zouche, Baron, 1556?-1625",
+    "date_place": "21-Apr-1591, Vienna",
+    "keywords": "Jesuits@https://www.wikidata.org/wiki/Q36380$Jesuits|Hugo Blotius@https://www.wikidata.org/wiki/Q1634852$D. Blotius|Rudolph II@https://www.wikidata.org/wiki/Q150586$emperor|Ferdinand II, Archduke of Austria@https://www.wikidata.org/wiki/Q313426$Duke|Archduke Matthias@https://www.wikidata.org/wiki/Q152157$archduke|Abraham Miller$a great drunkard|",
+    "abstract": "In this letter, dated April 21, 1591, from Vienna, Henry Wotton updates Lord Zouche on various matters, including his return of a book of arms and descents and his difficulties obtaining an architectural model. He describes his failed attempt to secure a drawing of a Lusthaus (pleasure house) from a master architect, who had lent the model to an Italian. Wotton suspects that the architect still possesses it but requires a bribe. Additionally, he reports a discovered plot in Graz to massacre Lutherans, possibly orchestrated by Rome, and how it was foiled when a messenger mistakenly delivered incriminating documents to the wrong Chapel Master. He also provides a colorful account of an Englishman in Vienna, Abraham Miller, whose misadventures reflect both personal folly and the broader tensions between the English and the Austrians regarding employment opportunities."
+  },
+  "markers_of_conspiratorial_language": {
+    "modal_verbs": [
+      "can",
+      "cannot",
+      "would",
+      "should (have been committed)",
+      "could not",
+      "shall",
+      "is expected"
+    ],
+    "evaluative_language": [
+      "dangerous",
+      "suspicion",
+      "unright",
+      "fool",
+      "unreverent",
+      "round answer",
+      "great drunkard",
+      "lies"
+    ],
+    "syntax_and_conditional_constructions": [
+      "“but without some crowns… I could not come to it” (implicit if/then bribery logic)",
+      "“upon condition if he can be made burgher of Vienna”",
+      "alternative attribution: “receiving from Rome; others… himself” (either/or framing)"
+    ],
+    "discourse_markers": [
+      "“We have since received intelligence…”",
+      "“as some, and the most say…; others…”",
+      "“as I hear more probably…”",
+      "“I well perceived…” (inferential stance)"
+    ],
+    "punctuation": [
+      "parenthetical asides (…)",
+      "semicolon balancing alternatives (;)",
+      "quotation-like emphasis via ‘those were his very words’"
+    ]
+  },
+  "analysis_overview": {
+    "segments": [
+      "Segment 1: Cipher-work and reputational risk (Steganography)",
+      "Segment 2: The Lusthaus model and insinuated bribery",
+      "Segment 3: Graz intelligence—alleged anti-Lutheran massacre plot and its paper trail",
+      "Segment 4: The messenger’s misdelivery and official containment actions",
+      "Segment 5: Abraham Miller—social rumor and national slights (non-core conspiratorial content)"
+    ],
+    "no_of_excerpts": {
+      "observed": 1,
+      "rumored": 2,
+      "inferred": 1
+    }
+  },
+  "excerpts": [
+    {
+      "excerpt": "“…besides added that it was a matter of some suspicion; by which word I well perceived that he had it, but without some crowns to still the suspicion I could not come to it.”",
+      "gcma_classification": "inferred",
+      "explanation_of_chosen_gcma_type": "Wotton deduces concealed intent (the architect’s continued possession of the model and an implied demand for a bribe) from a suggestive word (“suspicion”) and from his own inference (“I well perceived…”), rather than from an externally attested report or document.",
+      "paranoia_detected": false,
+      "explanation_of_paranoia_detection": "The language is irritable and accusatory, but it is bounded to a concrete transactional situation (petty corruption) and lacks apocalyptic imagery, obsessive generalization, or breathless punctuation.",
+      "people_mentioned_in_excerpt": [
+        "Hugo Blotius (D. Blotius)",
+        "Master of his Majesty’s Architecture (unnamed)",
+        "Italian (unnamed)"
+      ],
+      "segment": "Segment 2: The Lusthaus model and insinuated bribery"
+    },
+    {
+      "excerpt": "“We have since received intelligence of a dangerous matter discovered at Graz, where a massacre of the Lutherans should have been committed, and the complot written in ten sheets of paper…”",
+      "gcma_classification": "rumored",
+      "explanation_of_chosen_gcma_type": "The report enters as ‘intelligence’ rather than as Wotton’s eyewitness observation; the core act is framed in a modal (“should have been committed”), implying planned action with incomplete corroboration in the letter itself, even though the narrative gestures toward documentary evidence.",
+      "paranoia_detected": false,
+      "explanation_of_paranoia_detection": "The tone is serious (“dangerous”) but remains descriptive and administratively oriented; it does not escalate into totalizing suspicion or ideological frenzy.",
+      "people_mentioned_in_excerpt": [
+        "Lutherans (group)"
+      ],
+      "segment": "Segment 3: Graz intelligence—alleged anti-Lutheran massacre plot and its paper trail"
+    },
+    {
+      "excerpt": "“…with a Bandito (as some, and the most say, receiving from Rome; others, feigning and devising himself)… sent by his servant to the Chapel Master in the Jesuit College…”",
+      "gcma_classification": "rumored",
+      "explanation_of_chosen_gcma_type": "Wotton explicitly stages competing hearsay chains about authorship and sponsorship (‘most say… from Rome; others… himself’). The Rome connection—an ecclesiastical center of gravity in confessional politics—is presented as common talk needing verification.",
+      "paranoia_detected": false,
+      "explanation_of_paranoia_detection": "He signals uncertainty by balancing alternatives rather than insisting on an unstoppable plot; this is diplomatic caution more than paranoia.",
+      "people_mentioned_in_excerpt": [
+        "Jesuits (group)",
+        "Chapel Master in the Jesuit College (unnamed)",
+        "Bandito (unnamed)",
+        "Rome (as political-ecclesiastical locus)"
+      ],
+      "segment": "Segment 3: Graz intelligence—alleged anti-Lutheran massacre plot and its paper trail"
+    },
+    {
+      "excerpt": "“The messenger went unright… [and] read the discourse openly in the Council House, caused the gates to be well guarded, expostulated the matter with the Duke… advertised the Emperor of it by post, and sent the copy withal.”",
+      "gcma_classification": "observed",
+      "explanation_of_chosen_gcma_type": "This passage reports concrete procedural steps (public reading in the council house, guarding gates, questioning the Duke, notifying the Emperor, sending copies). Even if Wotton is not an eyewitness, the specificity and administrative sequence present the matter as a documented discovery and response rather than pure rumor.",
+      "paranoia_detected": false,
+      "explanation_of_paranoia_detection": "The passage reads like a containment-and-reporting protocol; there is no breathless syntax or sweeping claim that ‘no one can be trusted.’",
+      "people_mentioned_in_excerpt": [
+        "Chapel Master of the Lutheran side (unnamed)",
+        "Duke (Ferdinand II, Archduke of Austria)",
+        "Emperor (Rudolph II)"
+      ],
+      "segment": "Segment 4: The messenger’s misdelivery and official containment actions"
+    }
+  ]
+}
