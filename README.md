@@ -152,7 +152,8 @@ GCMA was developed for early modern diplomatic correspondence (late 16th–early
 
 ## License
 
-Add an appropriate open-source license (e.g., MIT or Apache 2.0) if you intend to publish and reuse the code broadly.
+This project is licensed under the MIT License.  
+See the `LICENSE` file for the full license text.
 
 ---
 
